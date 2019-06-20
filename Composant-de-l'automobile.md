@@ -20,9 +20,15 @@ Ensuite fixer la roue arrière avec des vis M3 5mm et les boulons correspondant.
 ![](https://github.com/Nair0fl/ArduinoCar/blob/master/img/Capture%20d%E2%80%99e%CC%81cran%202019-06-20%20a%CC%80%2011.58.49.png)
 - Placer le arduino sur les deux spacer et visser avec les même vis
 - Monter le Arduino Sensor Shield sur le Arduino en vous assurant que chaque pin soit connecté. 
+
 ![](https://github.com/Nair0fl/ArduinoCar/blob/master/img/Capture%20d%E2%80%99e%CC%81cran%202019-06-20%20a%CC%80%2011.59.08.png)
 
-# Le module bluetooth HM-10
+## Monter les moteurs
+Pour les deux moteurs, il est nécessaire de réaliser la procédure suivante : 
+- Sélectionner un câble rouge et un câble noir pour chaque moteur. Fixer le sur le moteur (via soudure ou autres procédés de fixation).
+- Placez le support en plastique depuis le haut du support. Alignez le motor , et insérez deux vis M3.
+
+## Le module bluetooth HM-10
 
 Pour pouvoir établir une connexion bluetooth sur l'arduino, un module est nécessaire. Un camarade de la classe nous a gentillement prêté son module HM-10 personnel afin que nous puissions réaliser notre partie de commande manuelle de la voiture. 
 Voici le module en question :
