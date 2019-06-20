@@ -9,4 +9,3 @@ Pour la création de notre manette, qui contrôle l'Arduino Car, nous avons eu b
 * Un raspberry : qui permet de traiter les signaux envoyés par le keypad et d'envoyer un signal bluetooth à la voiture.
 
 ### Software
-
