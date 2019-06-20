@@ -4,6 +4,6 @@ Dans le cadre du cursus du Master, nous avons choisi la majeur Internet Of Thing
  
 # Présentation du projet
 
-# Fonctionnalités
+## Fonctionnalités
 
-# Composants
+## Composants
