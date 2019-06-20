@@ -1,5 +1,0 @@
-# L'idée
-Nous avons voulu développer une manette en connexion Bluetooth pour diriger la voiture en mode manuel. Nous avions à disposition un seul module Bluetooth pour l’arduino. C’était donc la première contrainte de la manette. Le Raspberry a un module bluetooth intégré, nous avons donc pensé à faire la manette sur le Raspberry et à la connecter en bluetooth à l’arduino qui se situe sur la voiture. Le premier point à aborder était donc la connexion du raspberry à l'arduino afin de lui transmettre les données d'un joystick branché sur le raspberry. 
-
-# La réalisation
-Pour la connexion, nous avons utilisé des librairies ainsi que des programmes python pour envoyer des données sur l'arduino. Une fois cette étape franchie, nous avons voulu branché le joystick sur le raspberry mais nous avons rencontré un point de blocage. En effet, le raspberry ne possède pas de prise analogiques nécessaires au fonctionnement du joystick. Nous devions utilisé un module de transmission nommé 
