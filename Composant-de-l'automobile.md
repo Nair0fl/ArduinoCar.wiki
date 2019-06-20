@@ -43,6 +43,18 @@ Pour les deux moteurs, il est nécessaire de réaliser la procédure suivante :
 
 ![](https://github.com/Nair0fl/ArduinoCar/blob/master/img/Capture%20d%E2%80%99e%CC%81cran%202019-06-20%20a%CC%80%2015.34.33.png)
 
+## Assembler le capteur à ultra-son
+- Limer les deux hélices afin qu'il y ait seulement 3 trous et que la fin soit assez fin pour passé dans le support
+- Mettre les hélices dans le support et visser.
+
+
+-Utiliser la plus grosse vie pour attacher le servo moteur à la base
+
+
+Use the two 7 mm screws to connect the two halves to clamp the servo
+
+
+Strap the ultrasonic sensor, pins up, to the mount with two twist ties looped around the two transducers
 ## Le module bluetooth HM-10
 
 Pour pouvoir établir une connexion bluetooth sur l'arduino, un module est nécessaire. Un camarade de la classe nous a gentillement prêté son module HM-10 personnel afin que nous puissions réaliser notre partie de commande manuelle de la voiture. 
