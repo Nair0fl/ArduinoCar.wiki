@@ -22,6 +22,7 @@ Pour créer notre véhicule nous avons besoin de :
 * Un kit de voiture Arduino (ex : [celui-ci](https://www.amazon.fr/Ils-Ultrasonic-Tracking-Moteur-Arduino/dp/B0769H4FP9/ref=sr_1_14?keywords=Arduino+Car&qid=1561018404&s=gateway&sr=8-14))
 * Un module Bluetooth HM-10 pour Arduino
 * Un servo-moteur
-* Un couteau mix![](https://www.google.com/url?sa=i&source=images&cd=&ved=2ahUKEwjKyIO4z_fiAhVCxYUKHdAUDMIQjRx6BAgBEAU&url=https%3A%2F%2Fwww.mix-snacking.com%2Fnos-recettes%2Fa-emporter%2F8-salades-coffret%2Fjambon-speck-2%2F&psig=AOvVaw3GVnkyDvtvWP2jm5Yuq5Pv&ust=1561104991554152)
+* Un couteau de la salade Mix ![](https://www.mix-snacking.com/wp-content/uploads/2018/05/coffretspeck2.png)
 * Un Rasberry Pi A+ 2018
 * Un keypad 4 matrice
+* Un passif buzzer
