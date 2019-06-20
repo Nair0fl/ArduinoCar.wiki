@@ -12,6 +12,8 @@ Les deux moteurs qui le propulsent sont contrôlables individuellement, ce qui p
 
 Grâce à son émetteur et son récepteur ultrason, il est capable de détecter les obstacles se situant devant lui, et ainsi réagir à son environnement. Cela s'avère particulièrement utile lorsque le véhicule fonctionne en mode autonome afin d'éviter les obstacles. Ce capteur est monté sur un servo-moteur qui va fonctionner en permanence et ainsi permettre de disposer d'un champ de vision plus important.
 
+Afin de se défendre face à une éventuelle rencontre hostile, un second servo-moteur est utilisé pour manipuler un couteau à l'avant du véhicule.
 
+En mode manuel, notre véhicule est équipé d'un récepteur bluetooth recevant les instructions en provenance d'une télécommande, et les transmettant à la carte Arduino qui pourra alors commander les moteurs en conséquence.
 
 ## Composants
