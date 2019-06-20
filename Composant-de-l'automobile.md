@@ -28,6 +28,21 @@ Pour les deux moteurs, il est nécessaire de réaliser la procédure suivante :
 - Sélectionner un câble rouge et un câble noir pour chaque moteur. Fixer le sur le moteur (via soudure ou autres procédés de fixation).
 - Placez le support en plastique depuis le haut du support. Alignez le motor , et insérez deux vis M3.
 
+![](https://github.com/Nair0fl/ArduinoCar/blob/master/img/Capture%20d%E2%80%99e%CC%81cran%202019-06-20%20a%CC%80%2013.37.55.png)
+
+## Monter le Switch, la Batterie, et le L298N
+
+- Inserer le switch sur le haut du support entre les deux moteurs
+- Localiser le support de la batterie au travers du support et insérer deux vis avec des boulons
+
+![](https://github.com/Nair0fl/ArduinoCar/blob/master/img/Capture%20d%E2%80%99e%CC%81cran%202019-06-20%20a%CC%80%2015.30.14.png)
+
+![](https://github.com/Nair0fl/ArduinoCar/blob/master/img/Capture%20d%E2%80%99e%CC%81cran%202019-06-20%20a%CC%80%2015.34.24.png)
+- Supprimer les 3 caches sur le L298N board en tirant dessus.
+- Monter le L298N board sur les deux 'spacers' avec 2 autres vis 5mm
+
+![](https://github.com/Nair0fl/ArduinoCar/blob/master/img/Capture%20d%E2%80%99e%CC%81cran%202019-06-20%20a%CC%80%2015.34.33.png)
+
 ## Le module bluetooth HM-10
 
 Pour pouvoir établir une connexion bluetooth sur l'arduino, un module est nécessaire. Un camarade de la classe nous a gentillement prêté son module HM-10 personnel afin que nous puissions réaliser notre partie de commande manuelle de la voiture. 
