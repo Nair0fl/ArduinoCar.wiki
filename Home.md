@@ -6,4 +6,12 @@ Dans le cadre du cursus du Master, nous avons choisi la majeur Internet Of Thing
 
 ## Fonctionnalités
 
+Le véhicule que nous avons réalisé est contrôlé par une carte Arduino, alimenté par des piles, et peut fonctionner en mode manuel, contrôlé par l'utilisateur, ou en mode autonome grâce aux capteurs qui le composent.
+
+Les deux moteurs qui le propulsent sont contrôlables individuellement, ce qui permet de le diriger facilement.
+
+Grâce à son émetteur et son récepteur ultrason, il est capable de détecter les obstacles se situant devant lui, et ainsi réagir à son environnement. Cela s'avère particulièrement utile lorsque le véhicule fonctionne en mode autonome afin d'éviter les obstacles. Ce capteur est monté sur un servo-moteur qui va fonctionner en permanence et ainsi permettre de disposer d'un champ de vision plus important.
+
+
+
 ## Composants
