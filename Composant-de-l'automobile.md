@@ -65,6 +65,17 @@ Strap the ultrasonic sensor, pins up, to the mount with two twist ties looped ar
 
 ![](https://github.com/Nair0fl/ArduinoCar/blob/master/img/Capture%20d%E2%80%99e%CC%81cran%202019-06-20%20a%CC%80%2016.15.48.png) 
 
+## Ajouter un second servo moteur
+
+Dans l'espace rectangulaire à l'avant, vous pouvez ajouter une second servo moteur à l'aide de deux petites visses.
+L'hélice doit se trouver dans la partie inférieur.
+
+![](https://github.com/Nair0fl/ArduinoCar/blob/master/img/servo_2.png)
+
+Il peut être nécessaire de retirer les deux petites visses dans le servo moteur afin de faire passer les câbles.
+
+A l'aide d'une visse fixer le couteau à l'hélice.
+
 ## Connecter l'alimentation et les moteurs.
 
 - Connecter le cable rouge de la batterie vers un des blocs du boutton
