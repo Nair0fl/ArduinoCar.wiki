@@ -1,9 +1,9 @@
 # Composant de l'automobile
-Pour monter l'Arduino Car, nous nous sommes basés sur la documentation officielle fournis avec le kit.
+Pour monter l'Arduino Car, nous nous sommes basés sur la documentation officielle en anglais fournis avec le kit.
+Vous retrouverez la version traduite en français par nos soins ci-dessous.
 
 ## Ensemble des pièces fournis au sein du kit.
 ![](https://github.com/Nair0fl/ArduinoCar/blob/master/img/Capture%20d%E2%80%99e%CC%81cran%202019-06-20%20a%CC%80%2011.39.42.png)
-Voici la procédure que nous avons utilisées pour notre véhicule.
 
 ## Monter la roue arrière
 
@@ -47,14 +47,40 @@ Pour les deux moteurs, il est nécessaire de réaliser la procédure suivante :
 - Limer les deux hélices afin qu'il y ait seulement 3 trous et que la fin soit assez fin pour passé dans le support
 - Mettre les hélices dans le support et visser.
 
+![](https://github.com/Nair0fl/ArduinoCar/blob/master/img/Capture%20d%E2%80%99e%CC%81cran%202019-06-20%20a%CC%80%2016.00.42.png)
 
 -Utiliser la plus grosse vie pour attacher le servo moteur à la base
 
+![](https://github.com/Nair0fl/ArduinoCar/blob/master/img/Capture%20d%E2%80%99e%CC%81cran%202019-06-20%20a%CC%80%2016.00.49.png)
 
-Use the two 7 mm screws to connect the two halves to clamp the servo
+- Utiliser 2 vis 7mm pour lier les deux parties du stockeur afin de caler le moteur.
 
+![](https://github.com/Nair0fl/ArduinoCar/blob/master/img/Capture%20d%E2%80%99e%CC%81cran%202019-06-20%20a%CC%80%2016.00.56.png)
 
 Strap the ultrasonic sensor, pins up, to the mount with two twist ties looped around the two transducers
+
+![](https://github.com/Nair0fl/ArduinoCar/blob/master/img/Capture%20d%E2%80%99e%CC%81cran%202019-06-20%20a%CC%80%2016.01.02.png)
+
+- Viser le support sur la base.
+
+![](https://github.com/Nair0fl/ArduinoCar/blob/master/img/Capture%20d%E2%80%99e%CC%81cran%202019-06-20%20a%CC%80%2016.15.48.png) 
+
+## Connecter l'alimentation et les moteurs.
+
+- Connecter le cable rouge de la batterie vers un des blocs du boutton
+- Connecter l'autre câble sur l'autres bornes du bouton
+- Connecter les cables du moteurs sur le L298N.(Inverser sur le robot avance à l'envers).
+- Connecter deux longs câbles du cables noir de la terre vers la batterie et le cable rouge vers l'alimentation
+- Connecter deux cables GND vers le sensor shield the doubled black (ground) wire to the “GND” terminal on the shield.
+- Connecter deux cables d'alimentation vers le VCC terminal sur le sensor shield. 
+- Connecter deux cable du sensor shiel vers le L298N.
+
+![](https://github.com/Nair0fl/ArduinoCar/blob/master/img/Capture%20d%E2%80%99e%CC%81cran%202019-06-20%20a%CC%80%2016.34.25.png)
+
+- Connecter les autres modules.
+
+![](https://github.com/Nair0fl/ArduinoCar/blob/master/img/schemavoiture.001.jpeg)
+
 ## Le module bluetooth HM-10
 
 Pour pouvoir établir une connexion bluetooth sur l'arduino, un module est nécessaire. Un camarade de la classe nous a gentillement prêté son module HM-10 personnel afin que nous puissions réaliser notre partie de commande manuelle de la voiture. 
@@ -63,4 +89,3 @@ Voici le module en question :
 
 Source : https://www.programmez.com/magazine/article/module-hm-10-du-bluetooth-le-pour-votre-arduino-partie-1
 
-![](https://github.com/Nair0fl/ArduinoCar/blob/master/img/schemavoiture.001.jpeg)
