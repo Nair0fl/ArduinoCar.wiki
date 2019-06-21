@@ -2,6 +2,8 @@
 
 Les règles sont similaire à celles du jeu vidéo Rocket League.
 
+![](https://gamewave.fr/static/images/news/headers/5540c-rocket-league.jpg)
+
 Un mélange de jeu de voiture et de jeu de football. Par équipe ou en solo, le joueur contrôle un véhicule et peut ainsi frapper dans un ballon, avec pour objectif de marquer dans le but adverse.
 
 Le joueur peux personnaliser son véhicule avec diverses accessoires, comme le couteau que nous avons installé.
